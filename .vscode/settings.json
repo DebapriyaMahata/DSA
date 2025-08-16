@@ -1,0 +1,21 @@
+{
+    "java.project.sourcePaths": [
+        "Practice",
+        "9.Strings",
+        "7.BitManipulation",
+        "5.Divide&Conquer",
+        "4.TwodArray",
+        "4.2dArray",
+        "3.Hashing",
+        "2.ArrayList",
+        "16.BST",
+        "14.Greedy",
+        "13.Queue",
+        "12.Stack",
+        "11.LinkedList2",
+        "10.LinkedList1",
+        "1. Array",
+        "18.GRAPH"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}
